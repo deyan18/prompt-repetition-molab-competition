@@ -1,3 +1,9 @@
+# /// script
+# dependencies = [
+#   "marimo",
+#   "plotly",
+# ]
+# ///
 # pyright: reportRedeclaration=false
 
 import marimo
